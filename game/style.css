@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#141a12;color:#f2ecd9;font-family:Georgia,'Segoe UI',serif;display:flex;justify-content:center;padding:10px}
+#wrap{width:1024px;max-width:100%;position:relative}
+#topbar{display:flex;align-items:center;gap:18px;background:#222b1c;border:2px solid #4a5a38;border-radius:10px 10px 0 0;padding:8px 14px}
+#logo{font-size:22px;font-weight:bold;letter-spacing:2px;color:#ffb347}
+#clock{font-size:16px;background:#10150c;padding:5px 12px;border-radius:20px;border:1px solid #4a5a38;min-width:170px;text-align:center}
+#bars{margin-left:auto;display:flex;flex-direction:column;gap:4px}
+.bar-row{display:flex;align-items:center;gap:8px;font-size:13px}
+.bar{width:180px;height:13px;background:#0c0f09;border:1px solid #55663f;border-radius:7px;overflow:hidden}
+.fill{height:100%;transition:width .2s}
+.fill.hp{background:linear-gradient(90deg,#c0392b,#e74c3c)}
+.fill.hu{background:linear-gradient(90deg,#d68910,#f5b041)}
+#game{display:block;width:100%;background:#3d6b35;border-left:2px solid #4a5a38;border-right:2px solid #4a5a38;cursor:crosshair}
+#toast{position:absolute;top:120px;left:50%;transform:translateX(-50%);background:rgba(16,20,12,.88);border:1px solid #ffb347;color:#ffe1a8;padding:8px 18px;border-radius:20px;font-size:16px;opacity:0;transition:opacity .3s;pointer-events:none}
+#gameover{position:absolute;inset:70px 0 120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(10,8,6,.82);text-align:center}
+#gameover.hidden{display:none}
+#gameover h1{color:#ff7b54;font-size:36px}
+#restart{background:#ffb347;border:none;padding:10px 26px;font-size:17px;border-radius:8px;cursor:pointer;font-family:inherit;font-weight:bold}
+#hud{display:flex;align-items:center;gap:14px;background:#222b1c;border:2px solid #4a5a38;border-radius:0 0 10px 10px;padding:8px 12px;flex-wrap:wrap}
+#inventory{display:flex;gap:7px}
+.slot{background:#10150c;border:1px solid #55663f;border-radius:8px;width:66px;padding:5px 2px;text-align:center}
+.slot .ico{display:block;font-size:19px}
+.slot label{display:block;font-size:10px;color:#cbbf9d;text-transform:uppercase;letter-spacing:1px}
+.slot b{font-size:15px;color:#fff}
+#buildbar{display:flex;gap:7px}
+.build{background:#2e3a22;color:#f2ecd9;border:1px solid #66794c;border-radius:8px;padding:6px 9px;font-family:inherit;font-size:13px;cursor:pointer;text-align:left}
+.build small{color:#cbbf9d}
+.build.sel{border-color:#ffb347;background:#4a3a1a;box-shadow:0 0 8px #ffb34766}
+.build.cant{opacity:.45}
+#help{margin-left:auto;font-size:12px;color:#cbbf9d;max-width:220px}

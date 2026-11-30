@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwild — a tiny survival game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header id="topbar">
+    <div id="logo">🔥 EMBERWILD</div>
+    <div id="clock">☀ Day 1 · 08:00</div>
+    <div id="bars">
+      <div class="bar-row"><span>❤ Health</span><div class="bar"><div id="hp-fill" class="fill hp"></div></div><span id="hp-num">100</span></div>
+      <div class="bar-row"><span>🍖 Hunger</span><div class="bar"><div id="hu-fill" class="fill hu"></div></div><span id="hu-num">100</span></div>
+    </div>
+  </header>
+  <canvas id="game" width="1024" height="560"></canvas>
+  <div id="toast"></div>
+  <div id="gameover" class="hidden">
+    <h1>The wildwood claims you</h1>
+    <p id="go-stats"></p>
+    <button id="restart">Survive again</button>
+  </div>
+  <footer id="hud">
+    <div id="inventory">
+      <div class="slot"><span class="ico">🪵</span><label>Wood</label><b id="inv-wood">0</b></div>
+      <div class="slot"><span class="ico">🪨</span><label>Stone</label><b id="inv-stone">0</b></div>
+      <div class="slot"><span class="ico">🫐</span><label>Berry</label><b id="inv-berry">0</b></div>
+      <div class="slot tool"><span class="ico">🪓</span><label>Axe</label><b id="inv-axe">—</b></div>
+      <div class="slot tool"><span class="ico">🔦</span><label>Torch</label><b id="inv-torch">—</b></div>
+    </div>
+    <div id="buildbar">
+      <button data-build="campfire" class="build"><b>1</b> 🔥 Campfire<br><small>5 wood · 3 stone</small></button>
+      <button data-build="wall" class="build"><b>2</b> 🧱 Wall<br><small>3 wood</small></button>
+      <button data-build="torch" class="build"><b>3</b> 🔦 Torch<br><small>2 wood · 1 stone</small></button>
+      <button data-build="axe" class="build"><b>4</b> 🪓 Stone Axe<br><small>3 wood · 2 stone</small></button>
+    </div>
+    <div id="help">WASD move · Click / E gather &amp; attack · 1–4 build/craft · F eat berry</div>
+  </footer>
+</div>
+<script src="world.js"></script>
+<script src="player.js"></script>
+<script src="enemies.js"></script>
+<script src="crafting.js"></script>
+<script src="hud.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
